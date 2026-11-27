@@ -132,7 +132,7 @@ input,select,textarea{font-family:inherit}
 <h2 style="margin:0 0 14px;font-size:40px;font-weight:700">Explore Dholera in <span style="color:#facc15">3D</span></h2>
 <p style="margin:0;font-size:16px;line-height:1.7;color:#d1d5db">Every block rising from the plan is a land-use zone, coloured and placed exactly as DSIRDA has planned it. Drag to orbit, scroll to zoom, and tap a pin to fly there.</p>
 </div>
-<div id="d3" class="d3" data-map="img/dsirda-map.jpg">
+<div id="d3" class="m3d" data-map="img/dsirda-map.jpg">
 <canvas aria-label="Interactive 3D model of the Dholera SIR development plan"></canvas>
 <div data-labels class="d3-labels"></div>
 <div class="d3-bar">
@@ -158,9 +158,9 @@ input,select,textarea{font-family:inherit}
 </div>
 </section>
 <style>
-.d3{position:relative;height:720px;border-radius:18px;overflow:hidden;background:#0b1120;border:1px solid rgba(255,255,255,0.08);box-shadow:0 30px 80px rgba(0,0,0,0.45)}
-.d3 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
-.d3 canvas:active{cursor:grabbing}
+.m3d{position:relative;height:720px;border-radius:18px;overflow:hidden;background:#0b1120;border:1px solid rgba(255,255,255,0.08);box-shadow:0 30px 80px rgba(0,0,0,0.45)}
+.m3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.m3d canvas:active{cursor:grabbing}
 .d3-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .d3-label{position:absolute;left:0;top:0;pointer-events:auto;white-space:nowrap;background:rgba(11,17,32,0.82);color:#fff;border:1px solid rgba(250,204,21,0.55);border-radius:999px;padding:6px 12px;font:600 12px Montserrat,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:opacity .3s,background .3s,color .3s}
 .d3-label:hover,.d3-label.on{background:#eab308;color:#111827;border-color:#eab308}
@@ -179,11 +179,11 @@ input,select,textarea{font-family:inherit}
 .d3-loading span{width:34px;height:34px;border-radius:50%;border:3px solid #374151;border-top-color:#facc15;animation:d3spin 1s linear infinite}
 @keyframes d3spin{to{transform:rotate(360deg)}}
 .d3-fallback{display:none;position:absolute;inset:0;margin:auto;max-height:94%;max-width:94%}
-.d3.no-webgl canvas,.d3.no-webgl .d3-bar,.d3.no-webgl .d3-hint,.d3.no-webgl .d3-loading{display:none}
-.d3.no-webgl .d3-fallback{display:block}
+.m3d.no-webgl canvas,.m3d.no-webgl .d3-bar,.m3d.no-webgl .d3-hint,.m3d.no-webgl .d3-loading{display:none}
+.m3d.no-webgl .d3-fallback{display:block}
 .d3-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:22px;font-size:13px;color:#d1d5db}
 .d3-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
-@media (max-width:900px){.d3{height:520px}.d3-card{left:12px;right:12px;width:auto;top:auto;bottom:12px;transform:translateY(120%)}.d3-label{font-size:11px;padding:5px 9px}}
+@media (max-width:900px){.m3d{height:520px}.d3-card{left:12px;right:12px;width:auto;top:auto;bottom:12px;transform:translateY(120%)}.d3-label{font-size:11px;padding:5px 9px}}
 </style>
 <script type="module">
 import { init } from './js/dholera3d.js';
